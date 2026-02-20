@@ -1,0 +1,49 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: var(--radius-lg);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+    font-family: inherit;
+}
+
+.primary {
+    background: var(--primary);
+    color: white;
+    box-shadow: var(--shadow-soft);
+}
+
+.primary:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+.secondary {
+    background: var(--secondary);
+    color: var(--accent);
+}
+
+.secondary:hover {
+    background: #f8bbd0;
+}
+
+.whatsapp {
+    background: #25d366;
+    color: white;
+    box-shadow: 0 4px 14px 0 rgba(37, 211, 102, 0.3);
+}
+
+.whatsapp:hover {
+    background: #1ebe57;
+    transform: translateY(-2px);
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+}
